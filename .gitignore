@@ -1,0 +1,38 @@
+# Compiled Python files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+uploads/
+migrations/
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.flaskenv
+
+# Dependency directories
+lib/
+lib64/
+bin/
+include/
+share/
+
+# Package files
+*.egg-info/
+dist/
+build/
+
+# Database files
+*.db
+
+# macOS files
+.DS_Store
